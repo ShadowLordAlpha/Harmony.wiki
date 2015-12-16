@@ -24,6 +24,14 @@ harmony.setDataFile(new File("file"));
 ```
 both of these will have the same effect and passing `null` in as the argument will reset Harmony to use the default data file.
 
+If you want to add an email and/or password to the Data file it would look like this
+```
+{
+    "email": "email_here",
+    "password": "password_here"
+}
+```
+
 ##Adding Event Handlers
 Events are the main way Harmony communicates with the application and while there are two different modes that throw different events or events at different times they are all setup the same basic ways. The first is to use a whole object with the `@EventHandler` annotation on the methods that handle the events.
 ```Java
